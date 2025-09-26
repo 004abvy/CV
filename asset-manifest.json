@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/CV/static/css/main.4dd664a4.css",
+    "main.js": "/CV/static/js/main.f56bcd8a.js",
+    "static/media/resume.pdf": "/CV/static/media/resume.5ec25d5893553f93f84f.pdf",
+    "static/media/sign-py.jpg": "/CV/static/media/sign-py.9a2bfbf353db851e38ce.jpg",
+    "static/media/webp.png": "/CV/static/media/webp.37eb4e6dad416e1ca631.png",
+    "static/media/bg (1).jpg": "/CV/static/media/bg (1).937c27316a4eb8507bf9.jpg",
+    "static/media/webd.png": "/CV/static/media/webd.d67a5cb8634f41a77309.png",
+    "static/media/logo1.jpg": "/CV/static/media/logo1.bd64fa5710936c3fec0a.jpg",
+    "static/media/arrow.png": "/CV/static/media/arrow.4498f1347ee1a1e41a21.png",
+    "static/media/webpr.png": "/CV/static/media/webpr.c071733ddb734b10fb1f.png",
+    "static/media/Buster Regular.woff2": "/CV/static/media/Buster Regular.9c7b7b7bc47ee85707e9.woff2",
+    "static/media/giaza_pro-webfont.woff2": "/CV/static/media/giaza_pro-webfont.d51b88704b23b4d04619.woff2",
+    "static/media/med-py.jpg": "/CV/static/media/med-py.792d1c7e2e7676ef7e4d.jpg",
+    "static/media/CarlBrown.woff2": "/CV/static/media/CarlBrown.459b9bf544d92bf456b5.woff2",
+    "static/media/FuturaLT.woff2": "/CV/static/media/FuturaLT.c040c21acc6871b7e540.woff2",
+    "static/media/game2.webp": "/CV/static/media/game2.860a34c95b3c42368e5b.webp",
+    "index.html": "/CV/index.html",
+    "main.4dd664a4.css.map": "/CV/static/css/main.4dd664a4.css.map",
+    "main.f56bcd8a.js.map": "/CV/static/js/main.f56bcd8a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4dd664a4.css",
+    "static/js/main.f56bcd8a.js"
+  ]
+}
