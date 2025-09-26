@@ -1,0 +1,12 @@
+.beams-container {
+  position: fixed;        /* fixed to viewport */
+  top: 0;
+  left: 0;
+  width: 100vw;           /* full viewport width */
+  height: 100vh;          /* full viewport height */
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  z-index: -1;             /* behind all content */
+  pointer-events: none;   /* allow clicking on content */
+}
